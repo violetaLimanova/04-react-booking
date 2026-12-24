@@ -1,6 +1,5 @@
-
-import type { Room } from "@/components/types/room";
-import type { Booking } from "@/components/types/booking";
+import type { Room } from "@/types/room";
+import type { Booking } from "@/types/booking";
 
 const apiUrl = import.meta.env.VITE_API_URL;
 

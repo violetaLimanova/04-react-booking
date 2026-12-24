@@ -1,10 +1,10 @@
 import z from "zod";
 import styles from "./BookingForm.module.css";
-import type { Room } from "@/components/types/room";
+import type { Room } from "@/types/room";
 import { useEffect, useId } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { createBooking } from "@/components/services/bookingService";
+import { createBooking } from "@/services/bookingService";
 import { toast } from "sonner";
 
 export type BookingFormProps = {

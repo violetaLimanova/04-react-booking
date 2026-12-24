@@ -1,9 +1,9 @@
 import { BookingForm } from "@/components/BookingForm/BookingForm";
-import type { Room } from "../types/room";
+import type { Room } from "@/types/room";
 import styles from "./App.module.css";
 import { useEffect, useState } from "react";
 import { Toaster } from "sonner";
-import { fetchRooms } from "@/components/services/bookingService";
+import { fetchRooms } from "@/services/bookingService";
 
 export function App() {
   const [rooms, setRooms] = useState<Room[]>([]);
